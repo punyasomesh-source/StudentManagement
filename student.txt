@@ -1,0 +1,4 @@
+Student Details System
+Student Name:Ravi
+Usn:4GW25CS009
+Department:CSE
